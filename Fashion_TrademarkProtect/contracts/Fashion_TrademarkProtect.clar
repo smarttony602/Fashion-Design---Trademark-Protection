@@ -305,7 +305,6 @@
     (map-get? counterfeit-reports 
         { design-id: design-id, reporter: reporter, report-timestamp: report-timestamp })
 )
-
 ;; ============================================================================
 ;; Public Functions - Design Registration
 ;; ============================================================================
