@@ -936,7 +936,6 @@
 ;; ============================================================================
 ;; Utility Functions
 ;; ============================================================================
-
 (define-read-only (get-design-full-info (design-id uint))
     (match (map-get? fashion-designs design-id)
         design-data
