@@ -80,7 +80,6 @@
         is-public-domain: bool
     }
 )
-
 ;; Trademarks
 (define-map trademarks
     uint
