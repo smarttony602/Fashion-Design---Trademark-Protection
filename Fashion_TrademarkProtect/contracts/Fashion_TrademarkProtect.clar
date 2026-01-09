@@ -155,7 +155,6 @@
         is-authentic: bool
     }
 )
-
 ;; Counterfeit Reports
 (define-map counterfeit-reports
     { design-id: uint, reporter: principal, report-timestamp: uint }
