@@ -190,7 +190,6 @@
     { design-id: uint, trademark-id: uint }
     { usage-type: (string-ascii 50) }
 )
-
 ;; Royalty payments
 (define-map royalty-payments
     uint
