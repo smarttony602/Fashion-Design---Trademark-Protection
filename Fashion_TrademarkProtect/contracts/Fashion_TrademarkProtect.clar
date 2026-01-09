@@ -185,7 +185,6 @@
         tribute-percentage: uint
     }
 )
-
 ;; Trademark usage by designs
 (define-map design-trademarks
     { design-id: uint, trademark-id: uint }
