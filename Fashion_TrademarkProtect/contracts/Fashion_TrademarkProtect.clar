@@ -856,7 +856,6 @@
 ;; ============================================================================
 ;; Public Functions - Design Management
 ;; ============================================================================
-
 (define-public (update-design-pricing
     (design-id uint)
     (new-license-fee uint)
