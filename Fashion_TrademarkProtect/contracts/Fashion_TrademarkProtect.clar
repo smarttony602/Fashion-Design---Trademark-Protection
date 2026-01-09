@@ -704,7 +704,6 @@
 ;; ============================================================================
 ;; Public Functions - Authenticity Verification
 ;; ============================================================================
-
 (define-public (register-authentic-item
     (design-id uint)
     (item-serial (string-ascii 50))
