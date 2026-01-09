@@ -508,7 +508,6 @@
 ;; ============================================================================
 ;; Public Functions - Collections
 ;; ============================================================================
-
 (define-public (create-collection
     (collection-name (string-ascii 100))
     (season (string-ascii 50))
